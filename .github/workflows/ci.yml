@@ -582,7 +582,7 @@ jobs:
           cargo llvm-cov --no-report test -p scrap-core --test cucumber --locked
           cargo llvm-cov --no-report test -p scrap4rs --test cucumber --locked
           cargo llvm-cov report --lcov --output-path lcov.info
-      - uses: breezy-bays-labs/crap-rs/.github/actions/scorecard@ba71ba492073cda7aeae8936866a2fd480a0ba5a # crap-rs CAPSTONE quick-start template
+      - uses: breezy-bays-labs/crap-rs/.github/actions/scorecard@b8ab966f57302879d71a82c86c75db15ac8359c5 # crap-rs CAPSTONE quick-start template
         with:
           coverage: lcov.info
           src: crates/
